@@ -24,7 +24,7 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 |           |          Provide sample data for polls, and instructions how to import it.|
 
 
-#Milestones
+# Milestones
 | Iteration                     |Milestone               |
 |:------------------------------|:-------------------------------|
 |  1          |           Application displays a list of active polls and allows voting on each poll.|
