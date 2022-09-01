@@ -33,7 +33,7 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 |            |          User can easily return to polls list from any page. Does not need to use browser "Back" button.|
 |            |         If a URL of unpublished poll is entered, user is redirected to polls list page.|
 |        3    |         Users can login and logout.|
-|            |        Logged-in users can vote, but allowed only 1 vote per poll. User can change his/her vote on a poll.|
+|            |        Logged-in users can vote, but allowed only 1 vote per poll. User can change their vote on a poll.|
 
 # Software Process
 * Iterative and Incremental Development with 1 week iterations
