@@ -11,14 +11,4 @@ A working web app that displays poll questions, allows a visitor to select a pol
 
 # Tasks
 All tasks  recorded on [Project Board for Iteration 1](https://github.com/users/kulisarawiangin/projects/2/views/2).
-1. Create a Django project.
-2. Create a polls application with Question and Choice model classes (Tutorial part 2).
-3. Design the UI and navigation.
-   * home page (index) displays a list of poll questions with links to each question
-   * question detail page displays poll question and list of choices with a way of selecting a choice
-   * results page displays vote totals for a particular question, with navigation links
-4. Implement the view for home page and start of question detail page (Tutorial part 3)
-5. Implement a web form for question detail page, and back-end to handle the form submission and record a vote (Tutorial part 4)
-6. Write Unit Tests (Tutorial part 5)
-7. Add CSS styling (Tutorial part 6)
-8. Add at least 2 interesting questions to the application.
+
