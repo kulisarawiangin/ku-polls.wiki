@@ -5,4 +5,4 @@
 5. User can only submit during polling period.
 6. Users can't see the poll before the starting date.
 7. Anyone can view the results of a poll question at any time after the starting date.
-8.Administrator can modify poll and choice during polling period.
+8. Administrator can modify poll and choice during polling period.
