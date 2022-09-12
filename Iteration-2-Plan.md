@@ -9,7 +9,7 @@ Add poll's end date, implement the application navigation, application's style. 
 5. User can view result of poll.
 6. User can't vote poll after end date or unpublished polls.
 # Tasks
-All tasks  recorded on [Project Board for Iteration 1](https://github.com/users/kulisarawiangin/projects/2/views/2).
+All tasks  recorded on [Project Board for Iteration 2](https://github.com/users/kulisarawiangin/projects/4).
 
 # Evaluation Criteria
 1. The home page website shows a list of current polls.
