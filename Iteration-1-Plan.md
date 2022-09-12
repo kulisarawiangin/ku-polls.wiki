@@ -10,7 +10,7 @@ A working web app that displays poll questions, allows user to select a poll que
 6. Poll questions are created using the admin interface.
 7.Everyone can submit a vote on a poll question.
 # Tasks
-All tasks  recorded on [Project Board for Iteration 2](https://github.com/users/kulisarawiangin/projects/4).
+All tasks  recorded on [Project Board for Iteration 1](https://github.com/users/kulisarawiangin/projects/2/views/2).
 
 # Evaluation Criteria
 1. The home page website shows a list of current polls.
