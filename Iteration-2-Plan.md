@@ -18,4 +18,4 @@ All tasks  recorded on [Project Board for Iteration 1](https://github.com/users/
 4. All unit tests pass.
 5. background and font is easy to read.
 6. User can only vote poll in polling period.
-7. User can visit result of poll everytime
+7. User can visit result of poll all time.
